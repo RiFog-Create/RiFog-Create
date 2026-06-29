@@ -1,16 +1,28 @@
-## Hi there 👋
+# 🛡️ Hi, I'm Rishi [RiFog] | Cybersecurity & Backend Engineer
 
-<!--
-**RiFog-Create/RiFog-Create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build secure, resilient backend architectures and actively simulate network environments to understand modern threat vectors.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Technical Arsenal
+* **Languages:** Python, C, Bash
+* **Frameworks & Platforms:** FastAPI, Supabase, Linux Environments
+* **Hands-on Labs:** TryHackMe Premium (Ranked 205841 in the Top **9%**)
+
+---
+
+### 📁 Featured Security Work
+
+#### [1. Cybersecurity Labs & Tools](https://github.com/YOUR_USERNAME/Cybersecurity-Labs-and-Tools)
+> An archive of operational security tools I've built alongside structured vulnerability write-ups from premium lab networks.
+* **Key Project:** [Python Log Parser](https://github.com/YOUR_USERNAME/link-to-script) – Automated script detecting brute-force and SQLi attacks in raw server traffic logs.
+
+#### [2. Secure API Application Blueprint](https://github.com/YOUR_USERNAME/Secure-API-Blueprint)
+> A production-ready FastAPI backend designed with strict defense-in-depth security principles.
+* **Security Specs:** Implemented custom JWT role-based access control (RBAC), token-bucket rate limiting, and automated static security analysis (Bandit).
+
+---
+
+### 📈 TryHackMe Metrics & Connect
+* **TryHackMe Profile:** [View My Public Dashboard](https://tryhackme.com/p/GrayGloves)
+* **LinkedIn:** [Let's Connect](https://linkedin.com/in/rishi-fogla)
