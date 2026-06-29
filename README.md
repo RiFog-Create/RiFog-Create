@@ -13,7 +13,7 @@ I build secure, resilient backend architectures and actively simulate network en
 
 ### 📁 Featured Security Work
 
-#### [1. Cybersecurity Labs & Tools](https://github.com/YOUR_USERNAME/Cybersecurity-Labs-and-Tools)
+#### [1. Cybersecurity Labs & Tools](https://github.com/YOUR_USERNAME/Cybersecurity-Labs-and--Tools)
 > An archive of operational security tools I've built alongside structured vulnerability write-ups from premium lab networks.
 * **Key Project:** [Python Log Parser](https://github.com/YOUR_USERNAME/link-to-script) – Automated script detecting brute-force and SQLi attacks in raw server traffic logs.
 
