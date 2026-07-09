@@ -15,7 +15,7 @@ I build secure, resilient backend architectures and actively simulate network en
 
 #### [1. Cybersecurity Labs & Tools](https://github.com/RiFog-Create/Cybersecurity-Labs-and--Tools)
 > An archive of operational security tools I've built alongside structured vulnerability write-ups from premium lab networks.
-* **Key Project:** [Python Log Parser](https://github.com/RiFog-Create/Cybersecurity-Labs-and-Tools/tools/log_parser.py) – Automated script detecting brute-force and SQLi attacks in raw server traffic logs.
+* **Key Project:** [Python Log Parser](https://github.com/RiFog-Create/Cybersecurity-Labs-and--Tools/tools/log_parser.py) – Automated script detecting brute-force and SQLi attacks in raw server traffic logs.
 
 #### [2. Secure API Application Blueprint](https://github.com/YOUR_USERNAME/Secure-API-Blueprint)
 > A production-ready FastAPI backend designed with strict defense-in-depth security principles.
